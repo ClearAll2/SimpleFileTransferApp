@@ -2,6 +2,18 @@
 
 We are always making changes and improvements to Simple File Transfer.
 
+
+
+## 4.5.8.0
+
+* New default save folder: app folder\\ReceivedFiles
+* Updated connection status: Improved text and background color for easier status checks.
+* Updated save folder behavior: Right-click to change or reset the save folder; single-click to open it.
+* Fixed tooltip: The save folder now displays its tooltip correctly.
+* Fixed a bug that prevented the "Remove from queue" pop-up from appearing.
+
+
+
 ## 4.5.7.0
 
 * Upgraded transfer progress bar, now it shows speed and percentage.
