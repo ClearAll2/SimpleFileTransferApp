@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple File Transfer — Fast LAN &amp; Internet File Transfer for Windows</title>
+  <meta name="description" content="Send and receive multiple files simultaneously between Windows PCs with no file size limits. Supports IPv4, IPv6, UPnP, Local Peers, and auto-updates.">
+  <meta property="og:title" content="Simple File Transfer">
+  <meta property="og:description" content="Fast, direct file transfer between Windows PCs — no cloud, no size limits.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="screenshots/261.png">
+  <link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <img src="favicon.ico" alt="Simple File Transfer icon" class="brand-icon">
+        <span>Simple File Transfer</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary">
+        <a href="#features">Features</a>
+        <a href="#screenshots">Screenshots</a>
+        <a href="#guide">How to Use</a>
+        <a href="#changelog">Changelog</a>
+        <a href="#support">Privacy &amp; Support</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle color theme" title="Toggle theme">
+          <svg id="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none;">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg id="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none;">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a href="release/sft.zip" class="btn btn-primary btn-sm">Download</a>
+
+        <button id="mobile-menu-btn" class="icon-btn mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="badge-row">
+            <span class="pill pill-accent">
+              <span class="pill-dot"></span>
+              <span data-app-version>v4.5.8.0</span>
+            </span>
+            <span class="pill">Windows Desktop</span>
+            <span class="pill">No File Size Limit</span>
+          </div>
+
+          <h1>Direct file transfer between Windows PCs.</h1>
+          <p class="hero-subtitle">
+            Send and receive multiple files simultaneously over your local network or the internet—with IPv4, IPv6, UPnP, and local peer discovery built in.
+          </p>
+
+          <div class="hero-actions">
+            <a href="release/sft.zip" class="btn btn-primary">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span class="hero-btn-text">
+                <span>Download SFT</span>
+                <span class="btn-meta">sft.zip &middot; <span data-app-version>v4.5.8.0</span></span>
+              </span>
+            </a>
+
+            <a href="updater/SFT%20Updater.exe" class="btn btn-secondary">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="23 4 23 10 17 10"></polyline>
+                <polyline points="1 20 1 14 7 14"></polyline>
+                <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path>
+              </svg>
+              <span class="hero-btn-text">
+                <span>Download SFT Updater</span>
+                <span class="btn-meta">SFT Updater.exe &middot; <span data-updater-version>v1.6.1.0</span></span>
+              </span>
+            </a>
+          </div>
+
+          <div class="notice-box">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path>
+              <line x1="12" y1="9" x2="12" y2="13"></line>
+              <line x1="12" y1="17" x2="12.01" y2="17"></line>
+            </svg>
+            <div>
+              <strong>Important Note:</strong> This app is not digitally signed, so Windows SmartScreen may show a warning pop-up when first launched.
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="window-frame">
+            <div class="window-bar">
+              <div class="window-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span>Simple File Transfer</span>
+            </div>
+            <img
+              src="screenshots/261.png"
+              alt="Simple File Transfer main window"
+              data-lightbox-src="screenshots/261.png"
+              data-lightbox-caption="Main transfer interface &amp; local peers"
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Features</span>
+          <h2>Lightweight, direct, and built for speed.</h2>
+          <p>Everything you need to move files between computers without uploading to third-party servers.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="card">
+            <div class="feature-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="12" y1="18" x2="12" y2="12"></line>
+                <line x1="9" y1="15" x2="15" y2="15"></line>
+              </svg>
+            </div>
+            <h3>Multiple Files &amp; Queues</h3>
+            <p>Queue up multiple files in one go and manage active transfers cleanly without repeating steps.</p>
+          </article>
+
+          <article class="card">
+            <div class="feature-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="17 1 21 5 17 9"></polyline>
+                <path d="M3 11V9a4 4 0 0 1 4-4h14"></path>
+                <polyline points="7 23 3 19 7 15"></polyline>
+                <path d="M21 13v2a4 4 0 0 1-4 4H3"></path>
+              </svg>
+            </div>
+            <h3>Simultaneous Send &amp; Receive</h3>
+            <p>Send and receive files at the same time with live speed and percentage progress indicators.</p>
+          </article>
+
+          <article class="card">
+            <div class="feature-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18.178 8c5.096 0 5.096 8 0 8-5.095 0-7.133-8-12.739-8-4.585 0-4.585 8 0 8 5.606 0 7.644-8 12.74-8z"></path>
+              </svg>
+            </div>
+            <h3>No File Size Limit</h3>
+            <p>Transfer large archives, videos, or backups directly between machines without cloud caps.</p>
+          </article>
+
+          <article class="card">
+            <div class="feature-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="2" y1="12" x2="22" y2="12"></line>
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+              </svg>
+            </div>
+            <h3>IPv4, IPv6 &amp; UPnP</h3>
+            <p>Works across both IPv4 and IPv6 networks with UPnP port mapping support for easier connections.</p>
+          </article>
+
+          <article class="card">
+            <div class="feature-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </div>
+            <h3>Local Peers Discovery</h3>
+            <p>Integrated Local Peers panel lets you spot nearby devices and double-click to connect faster.</p>
+          </article>
+
+          <article class="card">
+            <div class="feature-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"></path>
+                <polyline points="21 3 21 8 16 8"></polyline>
+              </svg>
+            </div>
+            <h3>Automatic Updates</h3>
+            <p>Stay on the latest release effortlessly with the companion SFT Updater executable.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Screenshots -->
+    <section id="screenshots" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Interface</span>
+          <h2>Clean, focused desktop UI.</h2>
+          <p>Click any screenshot to inspect it in full size.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <article class="card shot-card" data-lightbox-src="screenshots/261.png" data-lightbox-caption="Main Transfer Window &amp; Local Peers">
+            <div class="shot-thumb-wrap">
+              <img src="screenshots/261.png" alt="Simple File Transfer screenshot 1" loading="lazy">
+            </div>
+            <div class="shot-caption">
+              Main Window <span>Click to zoom</span>
+            </div>
+          </article>
+
+          <article class="card shot-card" data-lightbox-src="screenshots/262.png" data-lightbox-caption="Connection &amp; Transfer Controls">
+            <div class="shot-thumb-wrap">
+              <img src="screenshots/262.png" alt="Simple File Transfer screenshot 2" loading="lazy">
+            </div>
+            <div class="shot-caption">
+              Transfer Controls <span>Click to zoom</span>
+            </div>
+          </article>
+
+          <article class="card shot-card" data-lightbox-src="screenshots/263.png" data-lightbox-caption="Queue, Progress &amp; Logs">
+            <div class="shot-thumb-wrap">
+              <img src="screenshots/263.png" alt="Simple File Transfer screenshot 3" loading="lazy">
+            </div>
+            <div class="shot-caption">
+              Queue &amp; Logs <span>Click to zoom</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Guide & Platform -->
+    <section id="guide" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Guide &amp; Compatibility</span>
+          <h2>Get started in minutes.</h2>
+          <p>Transfer on your local LAN right away, or connect over the internet using IPv6 or a virtual LAN.</p>
+        </div>
+
+        <div class="two-col">
+          <article class="card">
+            <h3>Transfer Over the Internet</h3>
+            <p>If your network has IPv6 or UPnP, you can connect directly. Otherwise, use a free virtual LAN tool:</p>
+            <ol class="steps-list">
+              <li>
+                <span class="step-num">1</span>
+                <span>Download and install <a href="https://www.radmin-vpn.com" target="_blank" rel="noopener noreferrer">Radmin VPN</a> on both computers.</span>
+              </li>
+              <li>
+                <span class="step-num">2</span>
+                <span>Create or join the same private network and share it with your friend.</span>
+              </li>
+              <li>
+                <span class="step-num">3</span>
+                <span>Connect inside Simple File Transfer using the IP address assigned by the VPN.</span>
+              </li>
+            </ol>
+            <div class="card-actions">
+              <a href="https://drive.google.com/file/d/1zlNjszlQIognsloPBZ6rg7XqaXN8fDAC/view" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                </svg>
+                Watch Demo Video
+              </a>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3>Supported Platforms</h3>
+            <p>Built exclusively for Windows desktops (no plans for other operating systems).</p>
+            <div class="os-grid">
+              <div class="os-item">
+                <span>Windows 11</span>
+                <span class="status-badge status-ok">Supported</span>
+              </div>
+              <div class="os-item">
+                <span>Windows 10</span>
+                <span class="status-badge status-ok">Supported</span>
+              </div>
+              <div class="os-item">
+                <span>Windows 7</span>
+                <span class="status-badge status-ok">Supported</span>
+              </div>
+              <div class="os-item">
+                <span>Windows 8 / 8.1</span>
+                <span class="status-badge status-warn">Not guaranteed</span>
+              </div>
+              <div class="os-item">
+                <span>Windows Vista</span>
+                <span class="status-badge status-warn">Not guaranteed</span>
+              </div>
+              <div class="os-item">
+                <span>Windows XP</span>
+                <span class="status-badge status-warn">Not guaranteed</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Changelog -->
+    <section id="changelog" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Release History</span>
+          <h2>Changelog</h2>
+          <p>Continuous improvements to connection reliability, transfer progress, and UI polish.</p>
+        </div>
+
+        <div id="changelog-list" class="changelog-list">
+          <details class="changelog-item" open>
+            <summary>
+              <span class="version-tag">
+                <span>v4.5.8.0</span>
+                <span class="latest-badge">Latest</span>
+              </span>
+              <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </summary>
+            <div class="changelog-body">
+              <ul>
+                <li>New default save folder: app folder\ReceivedFiles</li>
+                <li>Updated connection status: Improved text and background color for easier status checks.</li>
+                <li>Updated save folder behavior: Right-click to change or reset the save folder; single-click to open it.</li>
+                <li>Fixed tooltip: The save folder now displays its tooltip correctly.</li>
+                <li>Fixed a bug that prevented the "Remove from queue" pop-up from appearing.</li>
+              </ul>
+            </div>
+          </details>
+        </div>
+
+        <div class="changelog-controls">
+          <button id="changelog-toggle-btn" type="button" class="btn btn-secondary btn-sm" style="display:none;">
+            Show all releases
+          </button>
+          <a href="changelog.md" class="btn btn-secondary btn-sm">View raw changelog.md</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Privacy & Support -->
+    <section id="support" class="section">
+      <div class="container support-grid">
+        <article class="card">
+          <h3>Privacy Policy</h3>
+          <p>Your files and activity stay strictly between your devices.</p>
+          <ul class="privacy-list">
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>Does not collect, save, or transmit keystrokes when you type.</span>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>Does not access, collect, or transmit personal information that could identify you.</span>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>Does not share or transmit user-created data outside your direct transfer.</span>
+            </li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>Donate &amp; Contact</h3>
+          <p>If Simple File Transfer saves you time and you'd like to support development, you can buy me a coffee or reach out anytime.</p>
+          <div class="card-actions">
+            <a href="https://paypal.me/clearall2?country.x=VN&locale.x=en_US" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+              Buy me a coffee (PayPal)
+            </a>
+            <a href="mailto:lkonle@proton.me" class="btn btn-secondary btn-sm">
+              lkonle@proton.me
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>Simple File Transfer &middot; <span data-app-version>v4.5.8.0</span></div>
+      <div class="footer-links">
+        <a href="release/sft.zip">Download App</a>
+        <a href="updater/SFT%20Updater.exe">SFT Updater</a>
+        <a href="changelog.md">Changelog</a>
+        <a href="LICENSE">License</a>
+        <a href="mailto:lkonle@proton.me">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot preview">
+    <div class="lightbox-content">
+      <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Close preview">&times;</button>
+      <img id="lightbox-img" src="" alt="">
+      <div id="lightbox-caption" class="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
