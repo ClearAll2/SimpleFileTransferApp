@@ -2,6 +2,10 @@
 
 We are always making changes and improvements to Simple File Transfer.
 
+## 4.6.0.0
+
+* General improvements.
+
 
 
 ## 4.5.8.0
